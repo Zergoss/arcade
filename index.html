@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raphael's Arcade — Minigame Hub</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink: #0f0e0d;
+  --ink-muted: #6b6760;
+  --ink-faint: #b8b4ae;
+  --paper: #f7f5f2;
+  --accent: #c84b2f;
+  --accent-soft: #f5ede9;
+  --border: rgba(15,14,13,0.10);
+  --mono: 'DM Mono', monospace;
+  --serif: 'DM Serif Display', serif;
+  --sans: 'DM Sans', sans-serif;
+}
+
+.wrap {
+  font-family: var(--sans);
+  background: var(--paper);
+  color: var(--ink);
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4rem 2rem 5rem;
+  min-height: 100vh;
+}
+
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-family: var(--serif);
+  font-size: 52px;
+  line-height: 1.1;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
+
+h1 em { font-style: italic; color: var(--ink-muted); }
+
+.tagline {
+  font-size: 17px;
+  font-weight: 300;
+  color: var(--ink-muted);
+  max-width: 560px;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+}
+
+.divider {
+  border: none;
+  border-top: 0.5px solid var(--border);
+  margin: 2rem 0;
+}
+
+.section-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 1rem;
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-bottom: 2rem;
+}
+
+.game-card {
+  display: block;
+  background: white;
+  border: 0.5px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.4rem;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.game-card:hover {
+  border-color: rgba(200, 75, 47, 0.35);
+  transform: translateY(-2px);
+}
+
+.game-card .kicker {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.game-card .title {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: var(--ink);
+}
+
+.game-card .desc {
+  font-size: 13px;
+  color: var(--ink-muted);
+  line-height: 1.55;
+  margin-bottom: 10px;
+}
+
+.game-card .link-cue {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.contact-line {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink-faint);
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 0.5px solid var(--border);
+}
+
+.contact-line a { color: var(--ink-muted); }
+
+@media (max-width: 600px) {
+  .game-grid { grid-template-columns: 1fr; }
+  .wrap { padding: 3rem 1.5rem 4rem; }
+  h1 { font-size: 38px; }
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <p class="eyebrow">Minigame hub</p>
+  <h1>Raphael's <em>arcade.</em></h1>
+  <p class="tagline">A small collection of games I've built for fun. Each one lives and ships from its own project — this page just points you at them.</p>
+
+  <hr class="divider">
+
+  <p class="section-label">Games</p>
+  <div class="game-grid">
+    <a href="https://zergoss.github.io/tictactoe/" class="game-card">
+      <p class="kicker">Web App · Vanilla JS</p>
+      <p class="title">Tic-Tac-Toe</p>
+      <p class="desc">An unbeatable minimax AI, two-player mode, live scoreboard, and dark/light themes.</p>
+      <span class="link-cue">Play it →</span>
+    </a>
+    <a href="https://zergoss.github.io/egg-catcher/" class="game-card">
+      <p class="kicker">Web App · Canvas</p>
+      <p class="title">Clucky's Catch</p>
+      <p class="desc">An arcade-style egg-catching game with keyboard, touch, and mouse controls, animated sprites, and a scoring loop.</p>
+      <span class="link-cue">Play it →</span>
+    </a>
+  </div>
+
+  <div class="contact-line">
+    Raphael Roy-Laurore &nbsp;·&nbsp; <a href="https://zergoss.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:rroylaur@gmail.com">rroylaur@gmail.com</a>
+  </div>
+</div>
+
+</body>
+</html>
